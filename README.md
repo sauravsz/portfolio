@@ -17,12 +17,13 @@ Personal portfolio and systems showcase for **Saurav Sinha** (`sauravsz`), MBA c
 | **szcast** | Native macOS keyboard launcher & offline voice productivity suite (`143/143` tests) | Swift 6, SwiftUI, AppKit, CoreML | [Website](https://szcast.vercel.app) · [GitHub](https://github.com/sauravsz/szcast) |
 | **KeeRedux** | Native macOS SwiftUI KeePass vault, `kdx` CLI & MV3 browser extension (`45/45` tests) | SwiftUI, AppKit, libsodium, SQLite FTS5, Vision OCR | *Local macOS Build* |
 | **Systems Reader** | Single-owner read-it-later, Deepgram TTS, PDF reflow & RSS PWA (`135/135` tests) | TanStack Start, React 19, Supabase, Deepgram | *Private PWA* |
-| **Bench Notes / Smart Bookmark Organizer / AI Search Widget / Follow-Up Mailer** | Academic revision PWA, semantic link search, Pinecone catalog widget & IMAP email sequencer | TypeScript, React, Pinecone, Groq, Postgres | [Smart Bookmark Organizer](https://github.com/sauravsz/Smart-Bookmark-Organizer) |
+| **Bench Notes & Follow-Up Mailer** | Academic revision PWA (8 MBA courses, 256+ modules) & automated sequence engine (`23/23` tests) | TanStack Start, React 19, Node.js, Postgres, IMAP | *Showcased with Previews* |
+| **Smart Bookmark Organizer & AI Search Widget** | Browser AI embeddings link search & multi-tenant Pinecone/Groq storefront widget | TypeScript, `@xenova/transformers`, Pinecone, Groq | [Smart Bookmark Organizer](https://github.com/sauravsz/Smart-Bookmark-Organizer) |
 
 ## Tech Stack & Deployment
 
 - **Build:** Vite 6 + TypeScript + Tailwind CSS v4 (`@tailwindcss/vite`)
-- **Typography:** `Geist` + `JetBrains Mono`
+- **Typography & Motion:** `Geist` + `JetBrains Mono` with spring-physics transitions, matched-geometry pill gliders, screenshot zoom lightbox, and reduced-motion accessibility controls
 - **Hosting:** Vercel (`vercel.json`)
 
 ## Local Development
@@ -35,6 +36,7 @@ npm run build
 
 ## Contact
 
-- **Email:** `sauravsinhasz14@gmail.com`
+- **Portfolio:** [sauravsz.vercel.app](https://sauravsz.vercel.app)
+- **Email:** [Send Email](mailto:sauravsinhasz14@gmail.com)
 - **LinkedIn:** [linkedin.com/in/sauravsinhasz](https://www.linkedin.com/in/sauravsinhasz)
 - **GitHub:** [github.com/sauravsz](https://github.com/sauravsz)
