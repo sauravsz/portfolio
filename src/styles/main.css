@@ -7,7 +7,7 @@
 
 @layer base {
   :root {
-    /* Warm Alabaster Drafting Paper + Carbon Ink + Signal Vermilion */
+    /* Unified Daylight Architectural Palette: Warm Alabaster + Milled Stone + Signal Vermilion */
     --canvas: oklch(0.985 0.004 85);
     --surface: oklch(0.958 0.006 82);
     --surface-strong: oklch(0.928 0.008 80);
@@ -18,16 +18,7 @@
     --hairline: oklch(0.885 0.009 78);
     --hairline-soft: oklch(0.925 0.006 80);
 
-    /* Dark Graphite Contrast Band */
-    --dark-canvas: oklch(0.165 0.010 48);
-    --dark-surface: oklch(0.215 0.011 48);
-    --dark-elevated: oklch(0.255 0.012 48);
-    --dark-ink: oklch(0.965 0.004 85);
-    --dark-body: oklch(0.810 0.008 75);
-    --dark-muted: oklch(0.640 0.009 68);
-    --dark-hairline: oklch(0.305 0.011 52);
-
-    /* Single Load-Bearing Accent + Live Solver State Signal */
+    /* Single Load-Bearing Accent + Live Solver Signal */
     --accent: oklch(0.565 0.178 30);
     --accent-hover: oklch(0.505 0.178 30);
     --accent-soft: oklch(0.565 0.178 30 / 0.10);
@@ -387,6 +378,7 @@
 .mobile-drawer.is-open > *:nth-child(4) { transition-delay: 0.12s; }
 .mobile-drawer.is-open > *:nth-child(5) { transition-delay: 0.16s; }
 .mobile-drawer.is-open > *:nth-child(6) { transition-delay: 0.20s; }
+.mobile-drawer.is-open > *:nth-child(7) { transition-delay: 0.24s; }
 
 /* ==========================================================================
    DOUBLE-BEZEL HARDWARE ENCLOSURE
@@ -396,7 +388,11 @@
   border: 1px solid var(--hairline);
   border-radius: 28px;
   padding: 7px;
-  box-shadow: 0 24px 56px -28px rgba(22, 21, 19, 0.16);
+  box-shadow: 0 24px 56px -28px rgba(22, 21, 19, 0.14);
+}
+
+.stone-band .bezel {
+  background: var(--canvas);
 }
 
 .bezel-core {
@@ -779,7 +775,13 @@
    SECTION SCAFFOLDING & EDITORIAL RHYTHM
    ========================================================================== */
 .section {
-  padding: 104px 0;
+  padding: 100px 0;
+}
+
+.stone-band {
+  background: var(--surface);
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
 }
 
 .section-header {
@@ -790,10 +792,6 @@
   margin-bottom: 52px;
   padding-bottom: 24px;
   border-bottom: 1px solid var(--hairline);
-}
-
-.dark-band .section-header {
-  border-bottom-color: var(--dark-hairline);
 }
 
 .section-eyebrow {
@@ -830,8 +828,8 @@
 }
 
 .case-split + .case-split {
-  margin-top: 96px;
-  padding-top: 96px;
+  margin-top: 92px;
+  padding-top: 92px;
   border-top: 1px solid var(--hairline);
 }
 
@@ -849,7 +847,7 @@
 
 .case-title {
   margin: 10px 0 0;
-  font-size: clamp(24px, 2.5vw, 32px);
+  font-size: clamp(23px, 2.4vw, 31px);
   font-weight: 600;
   line-height: 1.16;
   letter-spacing: -0.025em;
@@ -950,14 +948,20 @@
   pointer-events: auto;
 }
 
-/* Asymmetric 2-Up Technical Builds (RouteIQ + Replenishment Engine) */
+/* Asymmetric 2-Up Technical Panels */
 .pair-grid {
-  margin-top: 92px;
-  padding-top: 84px;
+  margin-top: 88px;
+  padding-top: 80px;
   border-top: 1px solid var(--hairline);
   display: grid;
-  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
   gap: 32px;
+}
+
+.pair-grid.is-compact-top {
+  margin-top: 40px;
+  padding-top: 0;
+  border-top: none;
 }
 
 .build-panel {
@@ -1011,6 +1015,35 @@
   gap: 10px;
 }
 
+.metric-pair {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metric-tile {
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--canvas);
+  border: 1px solid var(--hairline-soft);
+}
+
+.metric-tile-num {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.metric-tile-label {
+  margin-top: 4px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
 .stack-row {
   display: flex;
   flex-wrap: wrap;
@@ -1026,123 +1059,73 @@
   color: var(--body);
 }
 
-/* ==========================================================================
-   DARK GRAPHITE BAND (PRIVATE CASE STUDIES + SZCAST)
-   ========================================================================== */
-.dark-band {
-  background: var(--dark-canvas);
-  color: var(--dark-ink);
-  border-top: 1px solid var(--dark-hairline);
-  border-bottom: 1px solid var(--dark-hairline);
+/* Additional Projects Ruled Ledger inside Stone Band */
+.catalog-wrap {
+  margin-top: 64px;
+  padding-top: 56px;
+  border-top: 1px solid var(--hairline);
 }
 
-.dark-band .section-title,
-.dark-band .case-title {
-  color: var(--dark-ink);
-}
-
-.dark-band .section-sub,
-.dark-band .case-desc {
-  color: var(--dark-body);
-}
-
-.dark-cases {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 32px;
-}
-
-.dark-panel {
-  padding: 32px;
-  border-radius: 22px;
-  background: var(--dark-surface);
-  border: 1px solid var(--dark-hairline);
+.catalog-head {
   display: flex;
-  flex-direction: column;
+  align-items: baseline;
   justify-content: space-between;
-  gap: 24px;
+  gap: 16px;
+  margin-bottom: 24px;
 }
 
-.dark-panel .status-tag {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: var(--dark-hairline);
-  color: var(--dark-body);
-}
-
-.dark-panel .stack-chip {
-  background: rgba(255, 255, 255, 0.06);
-  color: var(--dark-body);
-}
-
-.dark-metrics {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.dark-stat {
-  padding: 14px;
-  border-radius: 14px;
-  background: var(--dark-elevated);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.dark-stat-num {
-  font-family: var(--font-mono);
-  font-size: 22px;
+.catalog-title {
+  margin: 0;
+  font-size: 20px;
   font-weight: 600;
-  color: var(--dark-ink);
   letter-spacing: -0.02em;
+  color: var(--ink);
 }
 
-.dark-stat-label {
-  margin-top: 4px;
-  font-size: 12.5px;
-  color: var(--dark-muted);
+.catalog-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
 }
 
-/* szcast Horizontal Strip inside Dark Band */
-.szcast-strip {
-  margin-top: 40px;
-  padding: 28px;
-  border-radius: 24px;
-  background: var(--dark-surface);
-  border: 1px solid var(--dark-hairline);
+.catalog-list {
+  border-top: 1px solid var(--hairline);
+}
+
+.catalog-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
-  gap: 36px;
+  grid-template-columns: 220px minmax(0, 1fr) auto;
+  gap: 24px;
   align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--hairline);
 }
 
-.szcast-strip .btn-secondary {
-  background: var(--dark-elevated);
-  color: var(--dark-ink);
-  border-color: var(--dark-hairline);
+.catalog-name {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.015em;
 }
 
-.szcast-strip .btn-secondary:hover {
-  border-color: var(--dark-ink);
-  background: rgba(255, 255, 255, 0.1);
+.catalog-kind {
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--muted);
 }
 
-.szcast-strip .btn-primary {
-  background: var(--dark-ink);
-  color: var(--dark-canvas);
+.catalog-desc {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--body);
 }
 
-.szcast-strip .btn-primary:hover {
-  background: var(--accent);
-  color: var(--elevated);
-}
-
-.szcast-strip .btn-orb {
-  background: rgba(20, 19, 17, 0.14);
-}
-
-.szcast-preview {
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+.catalog-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -1186,14 +1169,8 @@
 }
 
 /* ==========================================================================
-   BACKGROUND, CAPABILITIES & TARGET ROLES
+   BACKGROUND, CAPABILITIES & TARGET LANES
    ========================================================================== */
-.background-band {
-  background: var(--surface);
-  border-top: 1px solid var(--hairline);
-  border-bottom: 1px solid var(--hairline);
-}
-
 .bg-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -1296,7 +1273,7 @@
    CLOSING CTA & FOOTER
    ========================================================================== */
 .closing {
-  padding: 104px 0 56px;
+  padding: 100px 0 56px;
 }
 
 .closing-stage {
@@ -1325,34 +1302,11 @@
   max-width: 48ch;
 }
 
-.contact-panel {
-  display: grid;
-  gap: 12px;
-}
-
-.email-box {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 12px 14px 12px 18px;
-  border-radius: 16px;
-  background: var(--canvas);
-  border: 1px solid var(--hairline);
-}
-
-.email-addr {
-  font-family: var(--font-mono);
-  font-size: 13.5px;
-  color: var(--ink);
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 .contact-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
+  justify-content: flex-end;
 }
 
 .footer-bar {
@@ -1400,8 +1354,6 @@
   .hero-grid,
   .case-split,
   .pair-grid,
-  .dark-cases,
-  .szcast-strip,
   .bg-grid,
   .closing-stage {
     grid-template-columns: minmax(0, 1fr);
@@ -1412,9 +1364,19 @@
     order: 0;
   }
 
-  .section-header {
+  .section-header,
+  .catalog-head {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .catalog-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .contact-links {
+    justify-content: flex-start;
   }
 
   .method-row {
@@ -1465,10 +1427,15 @@
     padding-top: 64px;
   }
 
+  .pair-grid.is-compact-top {
+    margin-top: 32px;
+    padding-top: 0;
+  }
+
   .hero-meta-strip,
   .wb-ledger,
   .scenario-metrics,
-  .dark-metrics {
+  .metric-pair {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1487,8 +1454,6 @@
   }
 
   .build-panel,
-  .dark-panel,
-  .szcast-strip,
   .closing-stage {
     padding: 22px;
   }
@@ -1513,11 +1478,6 @@
   .spec-val,
   .cap-list li span:last-child {
     text-align: left;
-  }
-
-  .email-box {
-    flex-direction: column;
-    align-items: flex-start;
   }
 }
 

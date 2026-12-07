@@ -1,4 +1,4 @@
-# Saurav Sinha | Operations, Supply Chain & Analytics Systems
+# Saurav Sinha | Operations, Supply Chain & Software Systems
 
 **Live Deployment:** [https://sauravsz.vercel.app](https://sauravsz.vercel.app)
 
@@ -15,6 +15,9 @@ Personal portfolio and systems showcase for **Saurav Sinha** (`sauravsz`), MBA c
 | **Assam Mental Health Ops DSS** | Two-Phase Simplex p-median siting (`-31.0%` travel time), Poisson & Markov modeling | React, TypeScript, Vite, Vitest (`15/15`) | *Private NESFIC 2026 Case Study* |
 | **E-Commerce Review Analyzer** | 200k-review NLP pipeline (XGBoost `0.815` F1), 6-aspect sentiment & anomaly detection | Python, XGBoost, TF-IDF, Plotly, Streamlit | *Private Analytics Case Study* |
 | **szcast** | Native macOS keyboard launcher & offline voice productivity suite (`143/143` tests) | Swift 6, SwiftUI, AppKit, CoreML | [Website](https://szcast.vercel.app) · [GitHub](https://github.com/sauravsz/szcast) |
+| **KeeRedux** | Native macOS SwiftUI KeePass vault, `kdx` CLI & MV3 browser extension (`45/45` tests) | SwiftUI, AppKit, libsodium, SQLite FTS5, Vision OCR | *Local macOS Build* |
+| **Systems Reader** | Single-owner read-it-later, Deepgram TTS, PDF reflow & RSS PWA (`135/135` tests) | TanStack Start, React 19, Supabase, Deepgram | *Private PWA* |
+| **Bench Notes / Smart Bookmark Organizer / AI Search Widget / Follow-Up Mailer** | Academic revision PWA, semantic link search, Pinecone catalog widget & IMAP email sequencer | TypeScript, React, Pinecone, Groq, Postgres | [Smart Bookmark Organizer](https://github.com/sauravsz/Smart-Bookmark-Organizer) |
 
 ## Tech Stack & Deployment
 
