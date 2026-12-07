@@ -615,6 +615,29 @@ function initCalmMotionToggle(): void {
   });
 }
 
+function initImageResilience(): void {
+  const imgs = Array.from(document.querySelectorAll<HTMLImageElement>("img[data-shot-img]"));
+  imgs.forEach((img) => {
+    const baseSrc = img.getAttribute("src") || "";
+    if (!baseSrc) return;
+    let attempts = 0;
+
+    const retryLoad = () => {
+      if (attempts >= 2) return;
+      attempts += 1;
+      const sep = baseSrc.includes("?") ? "&" : "?";
+      window.setTimeout(() => {
+        img.src = `${baseSrc}${sep}retry=${attempts}`;
+      }, 350 * attempts);
+    };
+
+    img.addEventListener("error", retryLoad);
+    if (img.complete && img.naturalWidth === 0) {
+      retryLoad();
+    }
+  });
+}
+
 function boot(): void {
   installSwiftUiSprings();
   initCalmMotionToggle();
@@ -627,6 +650,7 @@ function boot(): void {
   initKeeReduxFilterDemo();
   initSystemsReaderPreview();
   initGalleriesAndLightbox();
+  initImageResilience();
   initRevealObserver();
 }
 
