@@ -1,915 +1,839 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saurav | Operations, Supply Chain & AI Tools</title>
-  <meta name="description" content="MBA Operations & Marketing • B.Sc. Mathematics • Building practical supply chain tools and applied AI systems." />
-  <link rel="canonical" href="https://sauravsz.netlify.app" />
-  <meta property="og:title" content="Saurav | Operations, Supply Chain & AI Systems" />
-  <meta property="og:description" content="MBA Operations & Marketing • B.Sc. Mathematics • Building practical supply chain tools and applied AI systems." />
-  <meta property="og:url" content="https://sauravsz.netlify.app" />
+  <title>Saurav Sinha | Operations, Supply Chain &amp; Analytics Systems</title>
+  <meta name="description" content="MBA candidate in Operations & Marketing with a B.Sc. in Mathematics. Building optimization models, field analytics, and operational software." />
+  <link rel="canonical" href="https://sauravsz.vercel.app" />
+  <meta property="og:title" content="Saurav Sinha | Operations, Supply Chain &amp; Analytics Systems" />
+  <meta property="og:description" content="Optimization solvers, Amul distribution field analytics, multi-channel replenishment math, and applied AI tools." />
+  <meta property="og:url" content="https://sauravsz.vercel.app" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Saurav | Operations, Supply Chain & AI Systems" />
-  <meta name="twitter:description" content="MBA Operations & Marketing • B.Sc. Mathematics • Building practical supply chain tools and applied AI systems." />
-  
-  <!-- Typography: Humanist Warmth (DM Sans + Nunito + JetBrains Mono for Code) -->
+  <meta name="twitter:title" content="Saurav Sinha | Operations, Supply Chain &amp; Analytics Systems" />
+  <meta name="twitter:description" content="Optimization solvers, Amul distribution field analytics, multi-channel replenishment math, and applied AI tools." />
+  <meta name="theme-color" content="#fbfaf7" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            display: ['Nunito', 'DM Sans', 'sans-serif'],
-            sans: ['"DM Sans"', 'Nunito', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
-          },
-          colors: {
-            // Bear Design System Tokens
-            primary: '#dd4c4f', // Warm Coral Red
-            ink: '#444444',     // Warm Charcoal Ink
-            'ink-muted': '#888888',
-            canvas: '#ffffff',
-            'surface-1': '#f3f5f7',
-            'surface-2': '#e4e5e6',
-            hairline: '#d9d9d9',
-            
-            // Bear Multi-Theme Blob Palette
-            'teal-mid': '#8ec2c2',
-            'teal-light': '#b7d5d5',
-            'theme-purple': '#884aa8',
-            'theme-forest': '#2b6451',
-            'theme-blue': '#456aa3',
-          },
-          borderRadius: {
-            xs: '4px',
-            sm: '8px',
-            md: '16px',
-            lg: '40px', // Bear signature 40px radius
-            full: '9999px',
-          },
-          lineHeight: {
-            'bear-body': '30px', // Spacious Bear line height
-          }
-        }
-      }
-    };
-  </script>
-
-  <style>
-    /* ==========================================================
-       BEAR DESIGN SYSTEM & LIQUID GLASS CSS ENGINE
-       ========================================================== */
-    :root {
-      --accent-color: #dd4c4f;
-      --text-color: #444444;
-      --text-secondary-color: #888888;
-      --background-color: #ffffff;
-      --background-secondary-color: #f3f5f7;
-      --stroke-color: #d9d9d9;
-    }
-
-    html {
-      overflow-x: hidden;
-      width: 100%;
-    }
-
-    body {
-      background-color: #ffffff;
-      color: #444444;
-      font-family: "DM Sans", Nunito, sans-serif;
-      font-size: 18px;
-      line-height: 30px;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-      width: 100%;
-      position: relative;
-    }
-    @media (max-width: 640px) {
-      body {
-        font-size: 16px;
-        line-height: 26px;
-      }
-    }
-
-    /* Bear Scaled Display Headings */
-    .bear-headline-xl {
-      font-family: Nunito, "DM Sans", sans-serif;
-      font-size: 58px;
-      font-weight: 400;
-      line-height: 66px;
-      letter-spacing: -0.025em;
-      color: #444444;
-    }
-    @media (max-width: 640px) {
-      .bear-headline-xl {
-        font-size: 38px;
-        line-height: 46px;
-      }
-    }
-
-    .bear-section-heading {
-      font-family: Nunito, "DM Sans", sans-serif;
-      font-size: 44px;
-      font-weight: 400;
-      line-height: 50px;
-      letter-spacing: -0.02em;
-      color: #dd4c4f; /* Bear Coral Red Section Anchor */
-    }
-    @media (max-width: 640px) {
-      .bear-section-heading {
-        font-size: 30px;
-        line-height: 36px;
-      }
-    }
-
-    /* Bear Underline Decorator */
-    .bear-underline {
-      position: relative;
-      display: inline-block;
-    }
-    .bear-underline::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: 2px;
-      width: 100%;
-      height: 4px;
-      background-color: #dd4c4f;
-      border-radius: 9999px;
-    }
-
-    /* Bear 40px Card Frame (Responsive Padding & Radii) */
-    .bear-frame {
-      background-color: #ffffff;
-      border: 1px solid #d9d9d9;
-      border-radius: 40px;
-      padding: 36px;
-      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.04);
-      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    @media (max-width: 640px) {
-      .bear-frame {
-        border-radius: 28px;
-        padding: 22px 18px;
-      }
-    }
-    .bear-frame:hover {
-      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.08);
-      border-color: #c5c5c5;
-    }
-    /* Bear Button Primary (Charcoal fill, white text, 40px radius) */
-    .bear-btn-primary {
-      background-color: #444444;
-      color: #ffffff;
-      border-radius: 40px;
-      padding: 13px 30px;
-      height: 50px;
-      font-size: 17px;
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      border: 1px solid transparent;
-      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      cursor: pointer;
-    }
-    .bear-btn-primary:hover {
-      background-color: #222222;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px -4px rgba(68, 68, 68, 0.25);
-    }
-    .bear-btn-primary:active {
-      transform: scale(0.96);
-    }
-
-    /* Bear Button Secondary */
-    .bear-btn-secondary {
-      background-color: #ffffff;
-      color: #444444;
-      border: 1px solid #d9d9d9;
-      border-radius: 40px;
-      padding: 13px 30px;
-      height: 50px;
-      font-size: 17px;
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    .bear-btn-secondary:hover {
-      border-color: #444444;
-      background-color: #f3f5f7;
-      transform: translateY(-2px);
-    }
-    .bear-btn-secondary:active {
-      transform: scale(0.96);
-    }
-
-    /* ==========================================================
-       LIQUID GLASS ARCHITECTURE & OPTICAL SHADER LENS
-       ========================================================== */
-    .liquid-glass-nav {
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.95);
-      box-shadow: 
-        0 10px 30px -10px rgba(0, 0, 0, 0.05),
-        inset 0 1px 1px rgba(255, 255, 255, 0.95),
-        inset 0 -1px 2px rgba(0, 0, 0, 0.03);
-    }
-
-    .liquid-glass-lens {
-      background: rgba(255, 255, 255, 0.70);
-      backdrop-filter: blur(20px) saturate(190%);
-      -webkit-backdrop-filter: blur(20px) saturate(190%);
-      border: 1px solid rgba(255, 255, 255, 0.9);
-      box-shadow: 
-        0 20px 50px -15px rgba(142, 194, 194, 0.25),
-        inset 0 2px 4px rgba(255, 255, 255, 0.9),
-        inset 0 -2px 4px rgba(0, 0, 0, 0.02);
-      border-radius: 40px;
-      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
-    }
-    @media (max-width: 640px) {
-      .liquid-glass-lens {
-        border-radius: 28px;
-      }
-    }
-
-    /* Organic Freeform Blobs (Contained & Non-Overflowing) */
-    .blob-shape-1 {
-      position: absolute;
-      max-width: 100vw;
-      width: min(580px, 90vw);
-      height: 480px;
-      background: linear-gradient(135deg, rgba(142, 194, 194, 0.45) 0%, rgba(183, 213, 213, 0.25) 100%);
-      border-radius: 60% 40% 70% 30% / 45% 65% 35% 55%;
-      filter: blur(48px);
-      z-index: 0;
-      pointer-events: none;
-      animation: floatBlob1 18s ease-in-out infinite alternate;
-    }
-
-    .blob-shape-2 {
-      position: absolute;
-      max-width: 100vw;
-      width: min(520px, 85vw);
-      height: 500px;
-      background: linear-gradient(135deg, rgba(136, 74, 168, 0.25) 0%, rgba(142, 194, 194, 0.2) 100%);
-      border-radius: 40% 60% 35% 65% / 60% 35% 65% 40%;
-      filter: blur(52px);
-      z-index: 0;
-      pointer-events: none;
-      animation: floatBlob2 22s ease-in-out infinite alternate;
-    }
-
-    .blob-shape-3 {
-      position: absolute;
-      max-width: 100vw;
-      width: min(440px, 80vw);
-      height: 420px;
-      background: linear-gradient(135deg, rgba(221, 76, 79, 0.15) 0%, rgba(136, 74, 168, 0.18) 100%);
-      border-radius: 50% 50% 40% 60% / 40% 60% 50% 50%;
-      filter: blur(45px);
-      z-index: 0;
-      pointer-events: none;
-      animation: floatBlob3 16s ease-in-out infinite alternate;
-    }
-
-    @keyframes floatBlob1 {
-      0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
-      100% { transform: translate(60px, 40px) rotate(15deg) scale(1.08); }
-    }
-    @keyframes floatBlob2 {
-      0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
-      100% { transform: translate(-50px, -30px) rotate(-12deg) scale(1.05); }
-    }
-    @keyframes floatBlob3 {
-      0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
-      100% { transform: translate(40px, -40px) rotate(8deg) scale(0.95); }
-    }
-
-    /* iOS Purposeful Spring Animations */
-    .spring-interactive {
-      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
-    }
-    .spring-interactive:hover {
-      transform: translateY(-4px) scale(1.01);
-    }
-    .spring-interactive:active {
-      transform: scale(0.98);
-    }
-
-    /* Custom Code Styling (Roboto Mono / JetBrains) */
-    .bear-code-block {
-      background-color: #f3f5f7;
-      border: 1px solid #d9d9d9;
-      border-radius: 18px;
-      font-family: "JetBrains Mono", monospace;
-      color: #444444;
-    }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar { width: 7px; }
-    ::-webkit-scrollbar-track { background: #ffffff; }
-    ::-webkit-scrollbar-thumb { background: #d9d9d9; border-radius: 9999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #888888; }
-  </style>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
-<body class="selection:bg-[#dd4c4f]/15 selection:text-[#dd4c4f]">
+<body>
 
-  <!-- SVG Specular Refraction & Dispersion Filter (Liquid Glass) -->
-  <svg class="hidden" width="0" height="0">
-    <defs>
-      <filter id="liquid-refraction" x="0%" y="0%" width="100%" height="100%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" result="noise" />
-        <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" />
-      </filter>
-    </defs>
-  </svg>
+  <div id="copy-live-region" class="sr-only" aria-live="polite"></div>
 
-  <!-- FLOATING LIQUID GLASS NAVIGATION (TOP NAV) -->
-  <header class="fixed top-5 inset-x-0 z-50 flex justify-center px-4 pointer-events-none">
-    <nav class="pointer-events-auto liquid-glass-nav flex items-center justify-between gap-4 sm:gap-6 md:gap-8 px-5 sm:px-7 py-2.5 rounded-full text-base font-normal max-w-3xl w-auto shadow-lg">
-      <!-- Bear Mascot Icon / Initials -->
-      <a href="#hero" class="flex items-center gap-2.5 text-ink font-semibold tracking-tight hover:text-primary transition-colors whitespace-nowrap">
-        <div class="w-8 h-8 rounded-[10px] bg-primary flex items-center justify-center text-white shadow-sm font-display font-bold text-sm">
-          S
-        </div>
-        <span class="font-display font-semibold text-lg text-ink">saurav.</span>
+  <!-- FLOATING FLUID ISLAND NAVIGATION -->
+  <header class="nav-shell">
+    <nav class="nav-island" aria-label="Primary navigation">
+      <a href="#top" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="7" cy="7" r="2.2" fill="#c84b31"/>
+            <circle cx="17" cy="7" r="1.8" fill="#fbfaf7" fill-opacity="0.75"/>
+            <circle cx="7" cy="17" r="1.8" fill="#fbfaf7" fill-opacity="0.75"/>
+            <circle cx="17" cy="17" r="2.2" fill="#c84b31"/>
+            <path d="M9.2 7H14.8M15 9L9 15M9.2 17H14.8" stroke="#fbfaf7" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Saurav Sinha</span>
       </a>
 
-      <!-- Navigation Links (Single Line - whitespace-nowrap) -->
-      <div class="hidden sm:flex items-center gap-5 md:gap-7 text-[15px] sm:text-[16px] text-ink font-normal whitespace-nowrap">
-        <a href="#systems" class="hover:text-primary transition-colors whitespace-nowrap">My Tools</a>
-        <a href="#how-i-work" class="hover:text-primary transition-colors whitespace-nowrap">How I Work</a>
-        <a href="#field-work" class="hover:text-primary transition-colors whitespace-nowrap">Field Work</a>
-        <a href="#about" class="hover:text-primary transition-colors whitespace-nowrap">About</a>
+      <div class="nav-links">
+        <a href="#systems">Systems</a>
+        <a href="#fieldwork">Fieldwork</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#method">Method</a>
+        <a href="#background">Background</a>
       </div>
 
-      <!-- Action Button -->
-      <div class="flex items-center gap-2">
-        <a href="https://github.com/sauravsz" target="_blank" rel="noopener" class="text-ink-muted hover:text-ink p-1.5 transition-colors" title="GitHub">
-          <i data-lucide="github" class="w-5 h-5"></i>
+      <div class="nav-actions">
+        <button type="button" class="pill-ghost hide-sm" data-copy-email aria-label="Copy email address sauravsinhasz14@gmail.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span data-copy-label>Copy Email</span>
+        </button>
+
+        <a href="https://www.linkedin.com/in/sauravsinhasz" target="_blank" rel="noopener noreferrer" class="btn-primary btn-compact hide-sm">
+          <span>LinkedIn</span>
+          <span class="btn-orb" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M7 7h10v10"/>
+            </svg>
+          </span>
         </a>
-        <a href="https://linkedin.com/in/sauravsz" target="_blank" rel="noopener" class="bear-btn-primary !h-10 !py-1 !px-4 !text-sm !font-semibold whitespace-nowrap">
-          <span>Connect</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-        </a>
+
+        <button type="button" class="burger" id="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </nav>
   </header>
 
-  <!-- MAIN CONTAINER -->
-  <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-32 sm:pt-36 pb-24 sm:pb-32 space-y-20 sm:space-y-32 relative overflow-hidden">
+  <!-- MOBILE NAVIGATION OVERLAY -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a href="#systems">Systems</a>
+    <a href="#fieldwork">Fieldwork</a>
+    <a href="#case-studies">Case Studies</a>
+    <a href="#method">Method</a>
+    <a href="#background">Background</a>
+    <button type="button" data-copy-email>
+      <span data-copy-label>Copy Email (sauravsinhasz14@gmail.com)</span>
+    </button>
+    <a href="https://www.linkedin.com/in/sauravsinhasz" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
+
+  <main id="top">
 
     <!-- HERO SECTION -->
-    <section id="hero" class="relative pt-4 sm:pt-6 pb-8 sm:pb-12 text-center flex flex-col items-center">
-      
-      <!-- Background Organic Theme Blob Container -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none -z-10">
-        <div class="blob-shape-1 -top-10 left-1/2 -translate-x-1/2 opacity-80"></div>
-        <div class="blob-shape-2 top-40 -left-20 opacity-60"></div>
-      </div>
-      <!-- Content Column -->
-      <div class="relative z-10 max-w-2xl mx-auto space-y-6">
-        
-        <!-- Platform Tag (MBA first, then B.Sc.) -->
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-hairline text-ink-muted text-sm font-mono font-medium shadow-sm">
-          <span class="w-2 h-2 rounded-full bg-primary"></span>
-          <span>MBA Operations & Marketing • B.Sc. Mathematics</span>
-        </div>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
 
-        <!-- Main Headline (Simple & Clear) -->
-        <h1 class="bear-headline-xl">
-          I build supply chain tools that <span class="bear-underline">work</span>.
-        </h1>
-
-        <!-- Lead Paragraph (MBA student that builds...) -->
-        <p class="text-xl sm:text-[22px] text-ink font-normal leading-[34px] max-w-xl mx-auto">
-          I am an MBA student who builds practical supply chain tools. I combine math and fast AI to turn messy spreadsheets into reliable software for inventory, delivery routes, and everyday operations.
-        </p>
-
-        <!-- CTA Row -->
-        <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
-          <a href="#systems" class="bear-btn-primary">
-            <span>See What I've Built</span>
-            <i data-lucide="arrow-down" class="w-4 h-4"></i>
-          </a>
-          <a href="https://github.com/sauravsz" target="_blank" rel="noopener" class="bear-btn-secondary">
-            <i data-lucide="github" class="w-4 h-4"></i>
-            <span>github.com/sauravsz</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Mac Window Mockup & Stat Window (Bear 40px Radius & Liquid Glass Lens) -->
-      <div class="relative z-10 w-full mt-14">
-        <div id="hero-glass-lens" class="liquid-glass-lens p-6 sm:p-8 border border-white/90">
-          
-          <!-- Mac Window Traffic Lights -->
-          <div class="flex items-center justify-between pb-6 border-b border-hairline/60">
-            <div class="flex items-center gap-2">
-              <span class="w-3 h-3 rounded-full bg-[#ff5f56] border border-black/10 cursor-pointer hover:opacity-80 transition-opacity"></span>
-              <span class="w-3 h-3 rounded-full bg-[#ffbd2e] border border-black/10 cursor-pointer hover:opacity-80 transition-opacity"></span>
-              <span class="w-3 h-3 rounded-full bg-[#27c93f] border border-black/10 cursor-pointer hover:opacity-80 transition-opacity"></span>
-              <span class="text-xs font-mono text-ink-muted ml-3">saurav_projects.md</span>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Operations, Supply Chain &amp; Analytics</span>
             </div>
-            <div class="text-xs font-mono text-primary font-medium">
-              4 Working Tools
+
+            <h1>
+              I formalize supply chain math, then <span class="accent-word">ship the software</span>.
+            </h1>
+
+            <p class="hero-lead">
+              MBA candidate in Operations &amp; Marketing with a B.Sc. in Mathematics. I diagnose distribution bottlenecks in the field, write the deterministic optimization and inventory equations myself, and ship working analytical tools.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#systems" class="btn-primary">
+                <span>Explore Systems</span>
+                <span class="btn-orb" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                  </svg>
+                </span>
+              </a>
+
+              <button type="button" class="btn-secondary" data-copy-email>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span data-copy-label>sauravsinhasz14@gmail.com</span>
+              </button>
+
+              <a href="https://github.com/sauravsz" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+
+            <div class="hero-meta-strip">
+              <div>
+                <div class="meta-label">Education</div>
+                <div class="meta-value">MBA Ops · B.Sc. Math</div>
+              </div>
+              <div>
+                <div class="meta-label">Primary Field Study</div>
+                <div class="meta-value">1,974 Amul Beat Pitches</div>
+              </div>
+              <div>
+                <div class="meta-label">Target Locations</div>
+                <div class="meta-value">Bengaluru · Hyd · Remote</div>
+              </div>
             </div>
           </div>
 
-          <!-- Quantitative Metrics Strip (Plain Words) -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-6 text-left font-mono">
-            <div>
-              <div class="text-2xl sm:text-3xl font-normal font-display text-ink">Math & Ops</div>
-              <div class="text-xs text-ink-muted mt-0.5">Problem Solving</div>
-            </div>
-            <div>
-              <div class="text-2xl sm:text-3xl font-normal font-display text-ink">2 Months</div>
-              <div class="text-xs text-ink-muted mt-0.5">Amul Field Research</div>
-            </div>
-            <div>
-              <div class="text-2xl sm:text-3xl font-normal font-display text-primary">&lt; 300ms</div>
-              <div class="text-xs text-ink-muted mt-0.5">Fast Voice & Text AI</div>
-            </div>
-            <div>
-              <div class="text-2xl sm:text-3xl font-normal font-display text-ink">160+</div>
-              <div class="text-xs text-ink-muted mt-0.5">Connected AI Providers</div>
+          <!-- INTERACTIVE OPERATIONS & DISPATCH WORKBENCH -->
+          <div class="bezel" aria-label="Interactive Operations Workbench">
+            <div class="bezel-core">
+              <div class="workbench-head">
+                <span class="workbench-title">LIVE MODEL WORKBENCH</span>
+                <div class="seg-tabs" role="tablist" aria-label="Mathematical model selector">
+                  <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-wb-tab="lp">Routing LP</button>
+                  <button type="button" class="seg-tab" role="tab" aria-selected="false" data-wb-tab="cutoff">Lead Times</button>
+                  <button type="button" class="seg-tab" role="tab" aria-selected="false" data-wb-tab="siting">p-Median</button>
+                </div>
+              </div>
+
+              <div class="workbench-body">
+
+                <!-- PANEL 1: TRANSPORTATION LP -->
+                <div class="wb-panel is-active" data-wb-panel="lp">
+                  <div class="wb-top">
+                    <div>
+                      <div class="wb-kicker">torsz / RouteIQ Formulation</div>
+                      <h2 class="wb-heading">Transportation Cost Allocation</h2>
+                    </div>
+                    <span class="wb-stat-badge" id="lp-badge">Rs 1,420 optimal</span>
+                  </div>
+
+                  <div class="wb-toggle-row">
+                    <button type="button" class="wb-chip is-active" data-lp-scenario="baseline">Baseline Network</button>
+                    <button type="button" class="wb-chip" data-lp-scenario="disruption">F3 -&gt; W3 Corridor Closed</button>
+                  </div>
+
+                  <div class="lp-canvas">
+                    <svg class="lp-svg" viewBox="0 0 360 154" role="img" aria-label="Bipartite factory-to-warehouse shipping allocation diagram">
+                      <line data-lp-edge="f1-w1" class="lp-edge is-active" x1="66" y1="28" x2="294" y2="22" />
+                      <line data-lp-edge="f1-w4" class="lp-edge is-active" x1="66" y1="28" x2="294" y2="130" />
+                      <line data-lp-edge="f2-w2" class="lp-edge is-muted" x1="66" y1="77" x2="294" y2="58" stroke-dasharray="4 4" />
+                      <line data-lp-edge="f2-w3" class="lp-edge is-muted" x1="66" y1="77" x2="294" y2="94" stroke-dasharray="4 4" />
+                      <line data-lp-edge="f3-w2" class="lp-edge is-active" x1="66" y1="126" x2="294" y2="58" />
+                      <line data-lp-edge="f3-w3" class="lp-edge is-active" x1="66" y1="126" x2="294" y2="94" />
+
+                      <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">
+                        <rect x="8" y="14" width="58" height="28" rx="9" fill="#f3f1ec" stroke="#d8d2c7"/>
+                        <text x="37" y="32" text-anchor="middle" fill="#161513">F1 (25)</text>
+
+                        <rect x="8" y="63" width="58" height="28" rx="9" fill="#f3f1ec" stroke="#d8d2c7"/>
+                        <text x="37" y="81" text-anchor="middle" fill="#161513">F2 (25)</text>
+
+                        <rect x="8" y="112" width="58" height="28" rx="9" fill="#f3f1ec" stroke="#d8d2c7"/>
+                        <text x="37" y="130" text-anchor="middle" fill="#161513">F3 (30)</text>
+
+                        <rect x="294" y="8" width="58" height="28" rx="9" fill="#fefefd" stroke="#d8d2c7"/>
+                        <text x="323" y="26" text-anchor="middle" fill="#161513">W1 (15)</text>
+
+                        <rect x="294" y="44" width="58" height="28" rx="9" fill="#fefefd" stroke="#d8d2c7"/>
+                        <text x="323" y="62" text-anchor="middle" fill="#161513">W2 (15)</text>
+
+                        <rect x="294" y="80" width="58" height="28" rx="9" fill="#fefefd" stroke="#d8d2c7"/>
+                        <text x="323" y="98" text-anchor="middle" fill="#161513">W3 (15)</text>
+
+                        <rect x="294" y="116" width="58" height="28" rx="9" fill="#fefefd" stroke="#d8d2c7"/>
+                        <text x="323" y="134" text-anchor="middle" fill="#161513">W4 (10)</text>
+                      </g>
+                    </svg>
+                  </div>
+
+                  <div class="wb-ledger" id="lp-metrics">
+                    <div class="wb-cell">
+                      <div class="wb-cell-label">F1 -&gt; W1 / W4</div>
+                      <div class="wb-cell-val">15 + 10 u</div>
+                    </div>
+                    <div class="wb-cell">
+                      <div class="wb-cell-label">F3 -&gt; W2 / W3</div>
+                      <div class="wb-cell-val">15 + 15 u</div>
+                    </div>
+                    <div class="wb-cell">
+                      <div class="wb-cell-label">Solver Status</div>
+                      <div class="wb-cell-val is-ok">Balanced (VAM)</div>
+                    </div>
+                  </div>
+
+                  <div class="wb-formula" id="lp-note">
+                    Equal supply (55 u) and demand (55 u) balanced; minimum shipping path selected via Vogel and MODI stepping-stone check.
+                  </div>
+                </div>
+
+                <!-- PANEL 2: ASYMMETRIC LEAD-TIME REPLENISHMENT -->
+                <div class="wb-panel" data-wb-panel="cutoff">
+                  <div class="wb-top">
+                    <div>
+                      <div class="wb-kicker">trackmed Replenishment Math</div>
+                      <h2 class="wb-heading">Asymmetric Order-By Horizon</h2>
+                    </div>
+                    <span class="wb-stat-badge" id="inv-runway-badge">12d runway</span>
+                  </div>
+
+                  <div class="wb-slider-box">
+                    <div class="wb-slider-head">
+                      <label for="inv-rate-slider">Daily Burn Rate (24 units baseline)</label>
+                      <span id="inv-rate-label">2 units / day</span>
+                    </div>
+                    <input type="range" id="inv-rate-slider" class="wb-range" min="1" max="5" step="1" value="2" />
+                  </div>
+
+                  <div class="wb-ledger">
+                    <div class="wb-cell">
+                      <div class="wb-cell-label">Local (1d + 2d buf)</div>
+                      <div class="wb-cell-val is-ok" id="inv-local">In 9 days</div>
+                    </div>
+                    <div class="wb-cell">
+                      <div class="wb-cell-label">Regional (4d + 2d buf)</div>
+                      <div class="wb-cell-val is-ok" id="inv-regional">In 6 days</div>
+                    </div>
+                    <div class="wb-cell">
+                      <div class="wb-cell-label">Bulk (8d + 2d buf)</div>
+                      <div class="wb-cell-val is-urgent" id="inv-bulk">In 2 days</div>
+                    </div>
+                  </div>
+
+                  <div class="wb-formula">
+                    OrderBy = StockoutDate - (MaxChannelLeadTime + SafetyBuffer); in-transit shielding suppresses false alarms when parcels cover the gap.
+                  </div>
+                </div>
+
+                <!-- PANEL 3: FACILITY SITING p-MEDIAN -->
+                <div class="wb-panel" data-wb-panel="siting">
+                  <div class="wb-top">
+                    <div>
+                      <div class="wb-kicker">NESFIC 2026 Capacitated p-Median</div>
+                      <h2 class="wb-heading">District Mobile Unit Siting</h2>
+                    </div>
+                    <span class="wb-stat-badge" id="siting-badge">35.3 min (-31.0%)</span>
+                  </div>
+
+                  <div class="wb-toggle-row">
+                    <button type="button" class="wb-chip" data-siting-mode="hq">HQ-First Baseline</button>
+                    <button type="button" class="wb-chip is-active" data-siting-mode="pmedian">Simplex p-Median (P=2)</button>
+                  </div>
+
+                  <div class="siting-bars" id="siting-bars">
+                    <div class="siting-row">
+                      <div class="siting-row-head">
+                        <span>Primary Hub Assignment</span>
+                        <span>26.1 min</span>
+                      </div>
+                      <div class="siting-track"><div class="siting-fill is-ok" style="width: 42%;"></div></div>
+                    </div>
+                    <div class="siting-row">
+                      <div class="siting-row-head">
+                        <span>Peripheral Node Coverage</span>
+                        <span>38.9 min</span>
+                      </div>
+                      <div class="siting-track"><div class="siting-fill is-ok" style="width: 58%;"></div></div>
+                    </div>
+                    <div class="siting-row">
+                      <div class="siting-row-head">
+                        <span>Flood-Adjusted Worst Case</span>
+                        <span>49.5 min</span>
+                      </div>
+                      <div class="siting-track"><div class="siting-fill is-ok" style="width: 72%;"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="wb-formula" id="siting-note">
+                    Two-Phase Primal Simplex p-median LP places two mobile units directly across high-distress rural blocks in under 25 ms.
+                  </div>
+                </div>
+
+              </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- SYSTEMS SHOWCASE SECTION -->
-    <section id="systems" class="relative space-y-8 sm:space-y-12">
-      
-      <!-- Background Organic Blob Container -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none -z-10">
-        <div class="blob-shape-3 top-20 right-0 opacity-70"></div>
-      </div>
-      <div class="relative z-10 text-left space-y-2">
-        <h2 class="bear-section-heading">
-          Tools I've Built
-        </h2>
-        <p class="text-ink text-lg max-w-xl leading-[30px]">
-          Practical apps that handle stock reordering, calculate cheapest shipping paths, and run AI pipelines.
-        </p>
-      </div>
-
-      <div class="relative z-10 space-y-8">
-
-        <!-- SYSTEM 1: TRACKMED -->
-        <div class="bear-frame spring-interactive relative overflow-hidden bg-white">
-          <div class="flex flex-col md:flex-row md:items-start justify-between gap-6">
-            <div class="space-y-3 max-w-lg">
-              <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-1 text-primary text-xs font-mono font-medium border border-hairline">
-                <span>Inventory & Reorder Tracker</span>
-              </div>
-              <h3 class="text-2xl sm:text-3xl font-display font-normal text-ink">TrackMed</h3>
-              <p class="text-ink text-base sm:text-[17px] leading-bear-body">
-                Helps track medicine inventory and reorder before running out. It accounts for different delivery times (buying locally in 1 day vs. ordering online in a week) and lets you log orders by speaking or typing naturally.
-              </p>
-            </div>
-
-            <div class="text-right">
-              <span class="inline-flex items-center gap-1.5 text-xs font-mono text-[#2b6451] bg-[#8ec2c2]/20 px-3.5 py-1.5 rounded-full font-medium">
-                <span class="w-2 h-2 rounded-full bg-[#2b6451]"></span>
-                Private Tool
-              </span>
-            </div>
+    <!-- SELECTED SYSTEMS SHOWCASE -->
+    <section class="section" id="systems">
+      <div class="wrap">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">01 / Shipped Systems</div>
+            <h2 class="section-title">Tools built around real operational constraints</h2>
           </div>
-
-          <!-- Interactive Depletion Simulator (Liquid Glass Frame) -->
-          <div class="bear-code-block p-6 mt-6 space-y-4">
-            <div class="flex justify-between items-center text-sm font-mono text-ink">
-              <span class="font-semibold">Try Changing Daily Use:</span>
-              <span id="depletion-val" class="text-primary font-bold text-base">2 units / day</span>
-            </div>
-            
-            <input type="range" id="depletion-slider" min="1" max="5" value="2" class="w-full h-2 bg-hairline rounded-lg appearance-none cursor-pointer accent-primary" />
-            
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
-              <div class="bg-white p-4 rounded-[14px] border border-hairline">
-                <div class="text-xs text-ink-muted font-mono">Local Store (1 day away)</div>
-                <div id="local-cutoff" class="text-ink font-mono font-bold mt-1 text-base">Reorder in 8 days</div>
-              </div>
-              <div class="bg-white p-4 rounded-[14px] border border-hairline">
-                <div class="text-xs text-ink-muted font-mono">Regional Supplier (4 days away)</div>
-                <div id="reg-cutoff" class="text-[#884aa8] font-mono font-bold mt-1 text-base">Reorder in 5 days</div>
-              </div>
-              <div class="bg-white p-4 rounded-[14px] border border-hairline">
-                <div class="text-xs text-ink-muted font-mono">Online Delivery (8 days away)</div>
-                <div id="bulk-cutoff" class="text-primary font-mono font-bold mt-1 text-base">Reorder NOW</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tech Meta -->
-          <div class="flex flex-wrap items-center justify-between gap-4 pt-6 mt-6 border-t border-hairline text-xs font-mono text-ink-muted">
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-surface-1 rounded-md border border-hairline">Next.js</span>
-              <span class="px-3 py-1 bg-surface-1 rounded-md border border-hairline">Groq AI</span>
-              <span class="px-3 py-1 bg-surface-1 rounded-md border border-hairline">Supabase</span>
-              <span class="px-3 py-1 bg-surface-1 rounded-md border border-hairline">Mobile Web App</span>
-            </div>
-            <span>Medical Data Protected</span>
-          </div>
+          <p class="section-sub">
+            Every system below translates a mathematical model, database schema, or field workflow into software you can run and audit.
+          </p>
         </div>
 
-        <!-- TWO COLUMN GRID FOR TORSZ & SZROUTE -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          
-          <!-- SYSTEM 2: TORSZ -->
-          <div class="bear-frame spring-interactive flex flex-col justify-between space-y-6">
-            <div class="space-y-3">
-              <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-1 text-[#456aa3] text-xs font-mono font-medium border border-hairline">
-                <span>Route & Shipping Optimizer</span>
-              </div>
-              <h3 class="text-2xl sm:text-3xl font-display font-normal text-ink">torsz</h3>
-              <p class="text-ink text-base leading-bear-body">
-                An interactive web app that calculates the cheapest way to ship goods from multiple warehouses to multiple stores. It balances supplies automatically and maps project timelines.
-              </p>
+        <!-- SYSTEM 01: TORSZ -->
+        <article class="case-split" data-reveal>
+          <div>
+            <div class="case-index">01 / OPERATIONS RESEARCH &amp; IN-BROWSER SQL</div>
+            <h3 class="case-title">torsz</h3>
+            <p class="case-desc">
+              A zero-install web workspace combining a WebAssembly SQLite IDE, in-place spreadsheet cell editing, an interactive foreign-key schema graph, and 11 Operations Research solvers with a photo/text problem scanner.
+            </p>
 
-              <div class="bear-code-block p-4 text-xs font-mono space-y-2">
-                <div class="text-ink-muted font-semibold uppercase text-[11px]">What It Does</div>
-                <div class="flex items-center gap-2 text-[#2b6451] text-[13px]">
-                  <i data-lucide="check" class="w-4 h-4"></i>
-                  <span>Balances supply and demand automatically</span>
-                </div>
-                <div class="flex items-center gap-2 text-[#2b6451] text-[13px]">
-                  <i data-lucide="check" class="w-4 h-4"></i>
-                  <span>Finds the lowest cost shipping routes</span>
-                </div>
-                <div class="flex items-center gap-2 text-[#2b6451] text-[13px]">
-                  <i data-lucide="check" class="w-4 h-4"></i>
-                  <span>Draws project timeline charts (CPM)</span>
-                </div>
-              </div>
-            </div>
+            <ul class="spec-list">
+              <li>
+                <span class="spec-key">OR Solver Suite</span>
+                <span class="spec-val">11 deterministic models (Simplex, VAM/MODI, Hungarian, CPM/PERT, EOQ, Queuing)</span>
+              </li>
+              <li>
+                <span class="spec-key">SQL &amp; Data Grid</span>
+                <span class="spec-val">sql.js WASM + Monaco Editor + CSV/XLSX/SQLite import &amp; export</span>
+              </li>
+              <li>
+                <span class="spec-key">Verification</span>
+                <span class="spec-val">43 automated solver test cases + Vite/TypeScript CI build</span>
+              </li>
+            </ul>
 
-            <div class="flex items-center justify-between pt-4 border-t border-hairline">
-              <span class="text-xs font-mono text-ink-muted">React • TypeScript</span>
-              <a href="https://github.com/sauravsz/torsz" target="_blank" rel="noopener" class="bear-btn-secondary !h-9 !py-1 !px-4 !text-xs !font-semibold">
-                <span>View on GitHub</span>
-                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            <div class="case-links">
+              <a href="https://torsz.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <span>Open Live App</span>
+                <span class="btn-orb" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+              <a href="https://github.com/sauravsz/torsz" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <span>Source on GitHub</span>
               </a>
             </div>
           </div>
 
-          <!-- SYSTEM 3: SZROUTE -->
-          <div class="bear-frame spring-interactive flex flex-col justify-between space-y-6">
-            <div class="space-y-3">
-              <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-1 text-[#884aa8] text-xs font-mono font-medium border border-hairline">
-                <span>AI Gateway</span>
+          <div class="case-media bezel" data-gallery>
+            <div class="bezel-core">
+              <div class="media-toolbar">
+                <div class="seg-tabs" role="tablist" aria-label="torsz views">
+                  <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-shot-btn="solvers" data-caption="Transportation &amp; 11 OR solvers">OR Solvers</button>
+                  <button type="button" class="seg-tab" role="tab" aria-selected="false" data-shot-btn="sql" data-caption="WASM SQLite worksheet &amp; grid">SQL Worksheet</button>
+                </div>
+                <span class="media-caption" data-shot-caption>Transportation &amp; 11 OR solvers</span>
               </div>
-              <h3 class="text-2xl sm:text-3xl font-display font-normal text-ink">SZRoute</h3>
-              <p class="text-ink text-base leading-bear-body">
-                A fast gateway that connects apps to 160+ AI providers with automatic backup if one goes down, cutting prompt token costs by up to 68%.
-              </p>
-
-              <div class="bear-code-block p-4 space-y-2.5 font-mono text-xs">
-                <div class="flex justify-between items-center text-ink text-sm">
-                  <span>Prompt Token Savings:</span>
-                  <span class="text-[#884aa8] font-bold">68% Lower Cost</span>
-                </div>
-                <div class="w-full bg-white h-2.5 rounded-full overflow-hidden border border-hairline">
-                  <div class="bg-[#884aa8] h-full rounded-full" style="width: 68%"></div>
-                </div>
-                <div class="flex justify-between text-xs text-ink-muted pt-1">
-                  <span>Original: 4,200 tokens</span>
-                  <span>Compressed: 1,344 tokens</span>
-                </div>
+              <div class="shot-frame">
+                <img src="/assets/torsz-solvers.webp" alt="torsz Operations Research Transportation and Assignment solver matrix interface" class="is-active" data-shot-img="solvers" loading="eager" />
+                <img src="/assets/torsz-sql.webp" alt="torsz Monaco SQL worksheet and live SQLite results grid" data-shot-img="sql" loading="lazy" />
               </div>
             </div>
+          </div>
+        </article>
 
-            <div class="flex items-center justify-between pt-4 border-t border-hairline">
-              <span class="text-xs font-mono text-ink-muted">Vercel Edge</span>
-              <a href="https://szroute.vercel.app" target="_blank" rel="noopener" class="bear-btn-secondary !h-9 !py-1 !px-4 !text-xs !font-semibold">
-                <span>Try Gateway</span>
-                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        <!-- SYSTEM 02: AMUL FIELD DISTRIBUTION STUDY & DASHBOARD -->
+        <article class="case-split is-reversed" id="fieldwork" data-reveal>
+          <div>
+            <div class="case-index">02 / FIELD DISTRIBUTION &amp; RETAIL VOICE ANALYTICS</div>
+            <h3 class="case-title">Amul Silchar Market Study &amp; Intelligence Dashboard</h3>
+            <p class="case-desc">
+              Two months of structured distribution fieldwork across Silchar urban beats paired with a Python ETL pipeline and Next.js analytics dashboard measuring conversion velocity, beat productivity, and retailer margin friction.
+            </p>
+
+            <ul class="spec-list">
+              <li>
+                <span class="spec-key">Field Coverage</span>
+                <span class="spec-val">1,974 product pitches across 34 field days (601 audited outlet visits; 612 records in dashboard)</span>
+              </li>
+              <li>
+                <span class="spec-key">Retailer Surveys</span>
+                <span class="spec-val">140 retailer interviews (119 digitized in live voice matrix)</span>
+              </li>
+              <li>
+                <span class="spec-key">Key Diagnosis</span>
+                <span class="spec-val">89.8% margin dissatisfaction, 0.0% trade schemes, 93.8% core SKU supply</span>
+              </li>
+              <li>
+                <span class="spec-key">SKU Findings</span>
+                <span class="spec-val">Amul Lassi 200ml hero SKU; Rs 35 Butter (50g) stockout bottleneck</span>
+              </li>
+            </ul>
+
+            <div class="case-links">
+              <a href="https://szsalesdashboard.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <span>Open Dashboard</span>
+                <span class="btn-orb" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+              <a href="https://github.com/sauravsz/amul-sales-dashboard" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <span>Source &amp; ETL</span>
               </a>
             </div>
           </div>
 
+          <div class="case-media bezel" data-gallery>
+            <div class="bezel-core">
+              <div class="media-toolbar">
+                <div class="seg-tabs" role="tablist" aria-label="Amul dashboard views">
+                  <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-shot-btn="overview" data-caption="1,974 pitches · 49.3% conversion">Overview</button>
+                  <button type="button" class="seg-tab" role="tab" aria-selected="false" data-shot-btn="beats" data-caption="17 Silchar beats across 3 agencies">Beat Ranking</button>
+                </div>
+                <span class="media-caption" data-shot-caption>1,974 pitches · 49.3% conversion</span>
+              </div>
+              <div class="shot-frame is-amul">
+                <img src="/assets/amul-dashboard.webp" alt="Amul Field Sales and Route Intelligence executive dashboard showing 1,974 pitches and 89.8% margin gap" class="is-active" data-shot-img="overview" loading="lazy" />
+                <img src="/assets/amul-beats.webp" alt="Silchar beat productivity ranking table across Sengupta Agencies and Shaan Enterprise" data-shot-img="beats" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SYSTEMS 03 & 04: ROUTEIQ + MULTI-CHANNEL REPLENISHMENT -->
+        <div class="pair-grid" data-reveal>
+
+          <article class="build-panel">
+            <div>
+              <div class="build-head">
+                <span class="case-index">03 / NETWORK OPTIMIZATION</span>
+                <span class="status-tag">Public App · 9/9 Tests CI</span>
+              </div>
+              <h3 class="case-title">RouteIQ</h3>
+              <p class="case-desc">
+                Multi-scenario Python transportation optimizer using PuLP linear and mixed-integer programming to balance supply nodes, fixed-charge lane activations, capacity bounds, ESG carbon emissions, and Monte Carlo demand disruption risk.
+              </p>
+
+              <div class="scenario-box">
+                <div class="wb-toggle-row" style="margin-top: 0;">
+                  <button type="button" class="wb-chip is-active" data-route-scenario="baseline">Baseline</button>
+                  <button type="button" class="wb-chip" data-route-scenario="disruption">Disruption</button>
+                  <button type="button" class="wb-chip" data-route-scenario="cost_surge">Cost Surge</button>
+                </div>
+                <div class="scenario-metrics">
+                  <div class="wb-cell">
+                    <div class="wb-cell-label">Total Cost</div>
+                    <div class="wb-cell-val" id="rq-cost">Rs 28,400</div>
+                  </div>
+                  <div class="wb-cell">
+                    <div class="wb-cell-label">Active Lanes</div>
+                    <div class="wb-cell-val" id="rq-lanes">4 active</div>
+                  </div>
+                  <div class="wb-cell">
+                    <div class="wb-cell-label">Emissions</div>
+                    <div class="wb-cell-val is-ok" id="rq-co2">1.42 t CO2</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div class="stack-row">
+                <span class="stack-chip">Python 3.11</span>
+                <span class="stack-chip">PuLP LP/MIP</span>
+                <span class="stack-chip">NetworkX</span>
+                <span class="stack-chip">Streamlit</span>
+                <span class="stack-chip">ReportLab PDF</span>
+              </div>
+              <div class="case-links" style="margin-top: 0;">
+                <a href="https://szrouteiq.streamlit.app" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                  <span>Open RouteIQ</span>
+                  <span class="btn-orb" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7M7 7h10v10"/>
+                    </svg>
+                  </span>
+                </a>
+                <a href="https://github.com/sauravsz/RouteIQ" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="build-panel">
+            <div>
+              <div class="build-head">
+                <span class="case-index">04 / REPLENISHMENT ARCHITECTURE</span>
+                <span class="status-tag is-private">Sanitized Snapshot</span>
+              </div>
+              <h3 class="case-title">Multi-Channel Inventory Replenishment Engine (trackmed)</h3>
+              <p class="case-desc">
+                Deterministic replenishment engine built to model asymmetric supplier lead times (0 to 1 day local pickup, 3 to 5 day regional vendor, and 7 to 10 day bulk online) with whole-pack calendar planning and time-anchored stock depletion.
+              </p>
+
+              <ul class="spec-list">
+                <li>
+                  <span class="spec-key">Depletion Model</span>
+                  <span class="spec-val">Immutable baseline + timestamped restock ledger (zero midnight cron drift)</span>
+                </li>
+                <li>
+                  <span class="spec-key">Horizon Guards</span>
+                  <span class="spec-val">In-transit parcel shielding &amp; overdue shipment escalation</span>
+                </li>
+                <li>
+                  <span class="spec-key">Intent Parser</span>
+                  <span class="spec-val">Groq / Ollama REST JSON parser with deterministic regex fallback</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="space-y-4">
+              <div class="stack-row">
+                <span class="stack-chip">Next.js 16</span>
+                <span class="stack-chip">TypeScript</span>
+                <span class="stack-chip">Supabase Postgres</span>
+                <span class="stack-chip">SQLite Fallback</span>
+              </div>
+              <div class="case-links" style="margin-top: 0;">
+                <a href="https://github.com/sauravsz/trackmed" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                  <span>View Sanitized Architecture</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK BAND: HIGH-RIGOR CASE STUDIES & MACOS PRODUCTIVITY -->
+    <section class="section dark-band" id="case-studies">
+      <div class="wrap">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">02 / Quantitative Case Studies &amp; Craft</div>
+            <h2 class="section-title">Analytical depth across public health, NLP, and native desktop</h2>
+          </div>
+          <p class="section-sub">
+            Private challenge architectures and machine learning pipelines summarized with exact verified benchmarks.
+          </p>
         </div>
 
-        <!-- SYSTEM 4: JOBOPS -->
-        <div class="bear-frame spring-interactive">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-            <div class="space-y-2">
-              <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-1 text-primary text-xs font-mono font-medium border border-hairline">
-                <span>Job Search Helper</span>
+        <div class="dark-cases" data-reveal>
+
+          <article class="dark-panel">
+            <div>
+              <div class="build-head">
+                <span class="case-index">05 / PUBLIC-HEALTH OPS DSS</span>
+                <span class="status-tag">Private Submission · NESFIC 2026</span>
               </div>
-              <h3 class="text-2xl sm:text-3xl font-display font-normal text-ink">JobOps</h3>
-              <p class="text-ink text-base max-w-xl leading-bear-body">
-                An automated script that reads job postings, scores fit, and creates clean, one-page PDF resumes matched to each opening.
+              <h3 class="case-title">Assam Mental Health Decision Support System</h3>
+              <p class="case-desc">
+                100% client-side operational planning system built with co-applicant Soumyodeep Das for NHM Assam Challenge NESFIC-D-29. Pairs discrete Poisson surge detection (with monsoon flood multipliers) and a Two-Phase Primal Simplex p-median solver with Absorbing Markov Chain retention tracking.
+              </p>
+
+              <div class="dark-metrics" style="margin-top: 22px;">
+                <div class="dark-stat">
+                  <div class="dark-stat-num">-31.0%</div>
+                  <div class="dark-stat-label">Cachar mean travel time (51.2 to 35.3 min in &lt;25 ms)</div>
+                </div>
+                <div class="dark-stat">
+                  <div class="dark-stat-num">15 / 15</div>
+                  <div class="dark-stat-label">Vitest solver &amp; SHA-256 audit ledger tests passing</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stack-row">
+              <span class="stack-chip">React 19</span>
+              <span class="stack-chip">TypeScript</span>
+              <span class="stack-chip">Primal Simplex LP</span>
+              <span class="stack-chip">Poisson Z-Scores</span>
+              <span class="stack-chip">Markov Chain</span>
+              <span class="stack-chip">WebCrypto Audit</span>
+            </div>
+          </article>
+
+          <article class="dark-panel">
+            <div>
+              <div class="build-head">
+                <span class="case-index">06 / VOICE OF CUSTOMER NLP</span>
+                <span class="status-tag">Private Repo · 18 Pytest Tests</span>
+              </div>
+              <h3 class="case-title">E-Commerce Review Analyzer</h3>
+              <p class="case-desc">
+                Diagnostic Voice-of-Customer pipeline evaluating 200,000 e-commerce reviews (160k train / 40k test) across a Brand, Category, Product Line, and SKU hierarchy. Isolates 6 operational aspects and flags star-rating versus text-sentiment anomalies.
+              </p>
+
+              <div class="dark-metrics" style="margin-top: 22px;">
+                <div class="dark-stat">
+                  <div class="dark-stat-num">0.815 F1</div>
+                  <div class="dark-stat-label">XGBoost weighted score (vs 0.580 Naive Bayes, 0.494 rule)</div>
+                </div>
+                <div class="dark-stat">
+                  <div class="dark-stat-num">6 Aspects</div>
+                  <div class="dark-stat-label">Quality, delivery, price, packaging, service &amp; size/fit</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stack-row">
+              <span class="stack-chip">Python 3.10+</span>
+              <span class="stack-chip">XGBoost</span>
+              <span class="stack-chip">TF-IDF</span>
+              <span class="stack-chip">VADER / TextBlob</span>
+              <span class="stack-chip">Plotly + Streamlit</span>
+              <span class="stack-chip">Gemini Briefs</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- SZCAST NATIVE MACOS STRIP -->
+        <article class="szcast-strip" data-reveal>
+          <div>
+            <div class="build-head">
+              <span class="case-index">07 / NATIVE MACOS PRODUCTIVITY</span>
+              <span class="status-tag">Public · 143/143 Test Harnesses</span>
+            </div>
+            <h3 class="case-title" style="margin-top: 10px;">szcast</h3>
+            <p class="case-desc">
+              A fast Mac keyboard launcher and offline voice suite built in Swift 6 and AppKit. Combines 7 built-in offline voice models across 65+ languages (including Hinglish and Banglish), local bot-free meeting notes, clipboard history, file previews, and 6 adaptive themes.
+            </p>
+            <div class="case-links">
+              <a href="https://szcast.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <span>Visit szcast.vercel.app</span>
+                <span class="btn-orb" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+              <a href="https://github.com/sauravsz/szcast" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <span>GitHub Repo</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="szcast-preview">
+            <img src="/assets/szcast-launcher.webp" alt="szcast native macOS command palette launcher showing instant keyboard results" loading="lazy" />
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- OPERATING PRINCIPLES -->
+    <section class="section" id="method">
+      <div class="wrap">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">03 / Working Method</div>
+            <h2 class="section-title">How I connect math, fieldwork, and AI workflows</h2>
+          </div>
+          <p class="section-sub">
+            AI accelerates code generation, but only after the operational rules and edge cases are verified on paper.
+          </p>
+        </div>
+
+        <div class="method-ledger" data-reveal>
+          <div class="method-row">
+            <div class="method-num">01 / FIELD</div>
+            <h3 class="method-heading">Start where stock physically moves</h3>
+            <p class="method-copy">
+              Before modeling a route or dashboard, verify how retailers actually place orders, where distributor deliveries stall, and which margins hold up shelf priority.
+            </p>
+          </div>
+
+          <div class="method-row">
+            <div class="method-num">02 / EDGE</div>
+            <h3 class="method-heading">Model the failure modes explicitly</h3>
+            <p class="method-copy">
+              Real operations break on subtle edge cases: timezone midnight drift, same-day restock double-counts, overdue shipments masking shortages, and unbalanced supply nodes.
+            </p>
+          </div>
+
+          <div class="method-row">
+            <div class="method-num">03 / RIGOR</div>
+            <h3 class="method-heading">Deterministic math for numbers, AI for text</h3>
+            <p class="method-copy">
+              Never let a language model guess reorder dates or simplex pivots. Use LLMs to structure messy voice or text inputs, and keep every numerical calculation verifiable and unit-tested.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACKGROUND, CAPABILITIES & TARGET LANES -->
+    <section class="section background-band" id="background">
+      <div class="wrap">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">04 / Credentials &amp; Scope</div>
+            <h2 class="section-title">Education, analytical ownership &amp; target roles</h2>
+          </div>
+          <p class="section-sub">
+            Based in Silchar, Assam. Open to analytical and operations roles in Bengaluru, Hyderabad, Pune, or remote teams.
+          </p>
+        </div>
+
+        <div class="bg-grid" data-reveal>
+          <div>
+            <div class="edu-item">
+              <div class="edu-top">
+                <h3 class="edu-degree">MBA in Operations &amp; Marketing</h3>
+                <span class="edu-period">2025 to 2027</span>
+              </div>
+              <div class="edu-school">Jawaharlal Nehru School of Management Studies, Assam University, Silchar</div>
+              <p class="edu-detail">
+                Focused on Operations Research, Logistics &amp; Supply Chain Management, Total Quality Management, Sales &amp; Distribution, and Business Analytics.
               </p>
             </div>
-            <a href="https://github.com/sauravsz/JobOps" target="_blank" rel="noopener" class="bear-btn-secondary !h-10 !py-1.5 !px-5 !text-sm !font-semibold self-start sm:self-center">
-              <span>View Code</span>
-              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-        </div>
 
-      </div>
-    </section>
-
-    <!-- HOW I WORK WITH AI -->
-    <section id="how-i-work" class="relative space-y-8 sm:space-y-12">
-      
-      <!-- Background Organic Blob Container -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none -z-10">
-        <div class="blob-shape-1 top-40 -left-40 opacity-50"></div>
-      </div>
-      <div class="relative z-10 space-y-2">
-        <h2 class="bear-section-heading">
-          How I Work With AI
-        </h2>
-        <p class="text-ink text-lg max-w-2xl leading-[30px]">
-          AI is great for drafting and sorting information, but it struggles with real-world messiness. Here is how I combine AI with practical work:
-        </p>
-      </div>
-
-      <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-        
-        <div class="bear-frame spring-interactive flex flex-col justify-between space-y-4 !p-7">
-          <div class="space-y-3">
-            <div class="w-9 h-9 rounded-full bg-surface-1 text-primary font-mono font-bold flex items-center justify-center text-sm border border-hairline">
-              01
+            <div class="edu-item">
+              <div class="edu-top">
+                <h3 class="edu-degree">B.Sc. in Mathematics</h3>
+                <span class="edu-period">2019 to 2022</span>
+              </div>
+              <div class="edu-school">Gurucharan College, Silchar (Assam University)</div>
+              <p class="edu-detail">
+                Linear Algebra, Linear Programming, Numerical Methods, Calculus, and Probability Theory.
+              </p>
             </div>
-            <h3 class="text-2xl font-display font-normal text-ink">Go to the Source</h3>
-            <p class="text-ink text-base leading-bear-body">
-              Don't just read summaries online. Spend time with real store owners, distributors, and delivery drivers to see where bottlenecks actually happen.
-            </p>
           </div>
-          <div class="text-xs font-mono text-primary pt-3 border-t border-hairline font-semibold">
-            Real field observation
-          </div>
-        </div>
 
-        <div class="bear-frame spring-interactive flex flex-col justify-between space-y-4 !p-7">
-          <div class="space-y-3">
-            <div class="w-9 h-9 rounded-full bg-surface-1 text-[#456aa3] font-mono font-bold flex items-center justify-center text-sm border border-hairline">
-              02
+          <div>
+            <div class="cap-group">
+              <div class="cap-label">Target Career Lanes</div>
+              <ul class="cap-list">
+                <li><span>Supply Chain &amp; Inventory Planning</span><span>Cutoffs · EOQ · Network Flow</span></li>
+                <li><span>Operations &amp; Process Analytics</span><span>Throughput · SLAs · Siting LP</span></li>
+                <li><span>Business &amp; E-Commerce Analytics</span><span>Cohort Voice · SKU Margins</span></li>
+                <li><span>AI-Enabled Operations Analysis</span><span>Schemas · Automation · QA</span></li>
+              </ul>
             </div>
-            <h3 class="text-2xl font-display font-normal text-ink">Keep the Small Details</h3>
-            <p class="text-ink text-base leading-bear-body">
-              Real supply chains break on small things: supplier order cutoffs, late delivery trucks, or thin store profit margins. Don't smooth those details away.
-            </p>
-          </div>
-          <div class="text-xs font-mono text-[#456aa3] pt-3 border-t border-hairline font-semibold">
-            Real constraints matter
-          </div>
-        </div>
 
-        <div class="bear-frame spring-interactive flex flex-col justify-between space-y-4 !p-7">
-          <div class="space-y-3">
-            <div class="w-9 h-9 rounded-full bg-surface-1 text-[#2b6451] font-mono font-bold flex items-center justify-center text-sm border border-hairline">
-              03
+            <div class="cap-group">
+              <div class="cap-label">Owned Methods &amp; Technical Stack</div>
+              <ul class="cap-list">
+                <li><span>Operations Research</span><span>Simplex · VAM/MODI · CPM · Markov</span></li>
+                <li><span>Quantitative &amp; Data</span><span>SQL · Excel · PuLP · XGBoost · Typst</span></li>
+                <li><span>Web &amp; Cloud Stack</span><span>TypeScript · Next.js · Vite · Supabase</span></li>
+              </ul>
             </div>
-            <h3 class="text-2xl font-display font-normal text-ink">Math for Numbers, AI for Words</h3>
-            <p class="text-ink text-base leading-bear-body">
-              Never ask an AI to do math. Use AI to understand messy text or voice notes, and use clear math formulas to calculate the numbers reliably.
-            </p>
-          </div>
-          <div class="text-xs font-mono text-[#2b6451] pt-3 border-t border-hairline font-semibold">
-            Accurate calculations
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- FIELD RESEARCH (AMUL FMCG CASE STUDY) -->
-    <section id="field-work" class="bear-frame relative space-y-6 !p-8 sm:!p-10">
-      <div class="space-y-2">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-1 text-primary text-xs font-mono font-medium border border-hairline">
-          <span>Field Work</span>
-        </div>
-        <h2 class="bear-section-heading">
-          2 Months in the Field with Amul (GCMMF)
-        </h2>
-        <p class="text-ink text-lg max-w-2xl leading-[30px]">
-          I spent two months visiting local shops and distributors in Silchar to see why products run out on store shelves.
-        </p>
-      </div>
+    <!-- CLOSING CTA & FOOTER -->
+    <section class="closing" id="contact">
+      <div class="wrap">
+        <div class="closing-stage" data-reveal>
+          <div>
+            <div class="section-eyebrow">05 / Connect</div>
+            <h2>Looking for an analyst who models the math and builds the tool?</h2>
+            <p>
+              Always glad to talk through supply chain optimization, inventory planning, distribution analytics, or full-time/internship opportunities.
+            </p>
+          </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono pt-2">
-        <div class="bg-surface-1 p-5 rounded-[22px] border border-hairline">
-          <div class="text-3xl sm:text-4xl font-display font-normal text-ink">140+</div>
-          <div class="text-xs text-ink-muted mt-1">Shops Visited</div>
-        </div>
-        <div class="bg-surface-1 p-5 rounded-[22px] border border-hairline">
-          <div class="text-3xl sm:text-4xl font-display font-normal text-ink">4 Routes</div>
-          <div class="text-xs text-ink-muted mt-1">Delivery Beats</div>
-        </div>
-        <div class="bg-surface-1 p-5 rounded-[22px] border border-hairline">
-          <div class="text-3xl sm:text-4xl font-display font-normal text-primary">Profit Margins</div>
-          <div class="text-xs text-ink-muted mt-1">Pricing & Scheme Checks</div>
-        </div>
-      </div>
+          <div class="contact-panel">
+            <div class="email-box">
+              <span class="email-addr">sauravsinhasz14@gmail.com</span>
+              <button type="button" class="pill-ghost" data-copy-email>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span data-copy-label>Copy Email</span>
+              </button>
+            </div>
 
-      <div class="bear-code-block p-6 text-base space-y-2 border-l-4 border-l-primary">
-        <p class="leading-bear-body">
-          <strong class="text-ink font-semibold">What I Learned:</strong> Stores rarely run out of stock because people bought too much unexpectedly. They run out because store owners delay ordering when their profit margins feel too low or deliveries are irregular.
-        </p>
+            <div class="contact-links">
+              <a href="mailto:sauravsinhasz14@gmail.com" class="btn-primary">
+                <span>Email Directly</span>
+                <span class="btn-orb" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+              <a href="https://www.linkedin.com/in/sauravsinhasz" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/sauravsz" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer-bar">
+          <div>&copy; 2026 Saurav Sinha · Silchar, Assam, India</div>
+          <div class="footer-links">
+            <a href="https://github.com/sauravsz" target="_blank" rel="noopener noreferrer">github.com/sauravsz</a>
+            <a href="https://www.linkedin.com/in/sauravsinhasz" target="_blank" rel="noopener noreferrer">linkedin.com/in/sauravsinhasz</a>
+            <a href="#top">Back to top</a>
+          </div>
+        </footer>
       </div>
     </section>
-
-    <!-- ABOUT & EDUCATION -->
-    <section id="about" class="space-y-12 scroll-mt-24">
-      <div id="background" class="space-y-2">
-        <h2 class="bear-section-heading">
-          About & Background
-        </h2>
-        <p class="text-ink text-lg max-w-xl leading-[30px]">
-          Combining quantitative modeling, real field logistics, and applied AI systems.
-        </p>
-      </div>
-
-      <!-- About Profile Card -->
-      <div class="bear-frame bg-white space-y-6">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-hairline">
-          <div class="space-y-1">
-            <h3 class="text-2xl sm:text-3xl font-display font-normal text-ink">Saurav</h3>
-            <p class="text-sm font-mono text-ink-muted">MBA Candidate (Operations & Analytics) • B.Sc. Mathematics (9.05 CGPA)</p>
-          </div>
-          <div class="flex items-center gap-2">
-            <a href="https://sauravsz.netlify.app" class="inline-flex items-center gap-1.5 text-xs font-mono text-primary bg-surface-1 px-3 py-1.5 rounded-full border border-hairline hover:bg-surface-2 transition-colors">
-              <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-              <span>sauravsz.netlify.app</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-base text-ink leading-bear-body">
-          <div class="space-y-2">
-            <div class="text-xs font-mono font-semibold text-primary uppercase tracking-wider">What I Do</div>
-            <p>
-              I build functional tools for supply chain operations, inventory mechanics, and logistics optimization using modern AI workflows.
-            </p>
-          </div>
-          <div class="space-y-2">
-            <div class="text-xs font-mono font-semibold text-[#884aa8] uppercase tracking-wider">Field Reality</div>
-            <p>
-              Grounding software in field observations—from surveying 140+ retail distribution beats for Amul to modeling asymmetric vendor lead times.
-            </p>
-          </div>
-          <div class="space-y-2">
-            <div class="text-xs font-mono font-semibold text-[#2b6451] uppercase tracking-wider">Core Principle</div>
-            <p>
-              Math for quantitative optimization; fast AI inference for unstructured text and voice workflows. No corporate filler.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Education Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <div class="bear-frame space-y-3">
-          <div class="flex justify-between items-start">
-            <h3 class="text-2xl font-display font-normal text-ink">Assam (Central) University</h3>
-            <span class="text-xs font-mono text-primary font-semibold">2025 – 2027</span>
-          </div>
-          <div class="text-lg font-semibold text-ink">MBA in Operations & Marketing</div>
-          <p class="text-base text-ink leading-bear-body pt-2">
-            Studying supply chain management, operations research, total quality management (TQM), and distribution network strategy.
-          </p>
-        </div>
-
-        <div class="bear-frame space-y-3">
-          <div class="flex justify-between items-start">
-            <h3 class="text-2xl font-display font-normal text-ink">Gurucharan College, Silchar</h3>
-            <span class="text-xs font-mono text-[#2b6451] font-semibold">2019 – 2022</span>
-          </div>
-          <div class="text-lg font-semibold text-ink">B.Sc. in Mathematics (9.05 CGPA)</div>
-          <p class="text-base text-ink leading-bear-body pt-2">
-            Linear algebra, calculus, probability, linear programming, and analytical optimization methods.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- FOOTER / CALL TO ACTION -->
-    <footer class="pt-8 space-y-12">
-      <div class="bear-frame text-center py-14 space-y-6 bg-surface-1 border-hairline">
-        <h2 class="text-3xl sm:text-4xl font-display font-normal text-ink">
-          Let's build something <span class="bear-underline">useful</span>.
-        </h2>
-        <p class="text-ink text-lg max-w-md mx-auto leading-[30px]">
-          Always open to talking about supply chain ideas, building custom tools, or interesting projects.
-        </p>
-        <div class="flex flex-wrap justify-center items-center gap-4 pt-2">
-          <a href="https://linkedin.com/in/sauravsz" target="_blank" rel="noopener" class="bear-btn-primary">
-            <span>Connect on LinkedIn</span>
-            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-          </a>
-          <a href="https://github.com/sauravsz" target="_blank" rel="noopener" class="bear-btn-secondary">
-            <i data-lucide="github" class="w-4 h-4"></i>
-            <span>GitHub Profile</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-ink-muted pt-4 border-t border-hairline">
-        <div class="flex items-center gap-2">
-          <span>&copy; 2026 Saurav.</span>
-          <span>•</span>
-          <a href="https://sauravsz.netlify.app" class="hover:text-primary transition-colors">sauravsz.netlify.app</a>
-        </div>
-        <div class="flex items-center gap-4 mt-2 sm:mt-0">
-          <a href="#hero" class="hover:text-primary transition-colors">Back to top ↑</a>
-        </div>
-      </div>
-    </footer>
 
   </main>
 
-  <!-- Interactive JavaScript: Depletion Simulator & Specular Liquid Glass Physics -->
-  <script>
-    // 1. Initialize Lucide Icons
-    lucide.createIcons();
-
-    // 2. Depletion Simulator Logic
-    const slider = document.getElementById('depletion-slider');
-    const depletionVal = document.getElementById('depletion-val');
-    const localCutoff = document.getElementById('local-cutoff');
-    const regCutoff = document.getElementById('reg-cutoff');
-    const bulkCutoff = document.getElementById('bulk-cutoff');
-
-    const totalStock = 20;
-
-    function updateSimulation() {
-      const rate = parseInt(slider.value, 10);
-      depletionVal.textContent = rate + (rate === 1 ? ' unit / day' : ' units / day');
-
-      const daysRemaining = Math.floor(totalStock / rate);
-
-      // Local (1d lead time)
-      const localDays = Math.max(0, daysRemaining - 1);
-      localCutoff.textContent = localDays === 0 ? 'Reorder NOW' : 'Reorder in ' + localDays + ' days';
-
-      // Regional (4d lead time)
-      const regDays = Math.max(0, daysRemaining - 4);
-      regCutoff.textContent = regDays === 0 ? 'Reorder NOW' : 'Reorder in ' + regDays + ' days';
-
-      // Bulk Online (8d lead time)
-      const bulkDays = Math.max(0, daysRemaining - 8);
-      bulkCutoff.textContent = bulkDays === 0 ? 'Reorder NOW' : 'Reorder in ' + bulkDays + ' days';
-    }
-
-    if (slider) {
-      slider.addEventListener('input', updateSimulation);
-      updateSimulation();
-    }
-
-    // 3. Apple/SwiftUI Liquid Glass Specular Lens Physics (Mouse Parallax & Refraction)
-    const glassLens = document.getElementById('hero-glass-lens');
-    if (glassLens && window.matchMedia('(pointer: fine)').matches) {
-      glassLens.addEventListener('mousemove', (e) => {
-        const rect = glassLens.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        const centerX = rect.width / 2;
-        const centerY = rect.height / 2;
-        const deltaX = (x - centerX) / centerX;
-        const deltaY = (y - centerY) / centerY;
-
-        glassLens.style.transform = `perspective(1000px) rotateX(${-deltaY * 2.5}deg) rotateY(${deltaX * 2.5}deg) translateY(-2px)`;
-        glassLens.style.boxShadow = `
-          ${-deltaX * 10}px ${20 - deltaY * 10}px 50px -15px rgba(142, 194, 194, 0.35),
-          inset ${deltaX * 3}px ${2 + deltaY * 3}px 6px rgba(255, 255, 255, 0.95),
-          inset 0 -2px 4px rgba(0, 0, 0, 0.02)
-        `;
-      });
-
-      glassLens.addEventListener('mouseleave', () => {
-        glassLens.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
-        glassLens.style.boxShadow = `
-          0 20px 50px -15px rgba(142, 194, 194, 0.25),
-          inset 0 2px 4px rgba(255, 255, 255, 0.9),
-          inset 0 -2px 4px rgba(0, 0, 0, 0.02)
-        `;
-      });
-    }
-  </script>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

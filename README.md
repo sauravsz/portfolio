@@ -1,66 +1,37 @@
-# Saurav | Operations, Supply Chain & Applied AI Systems
+# Saurav Sinha | Operations, Supply Chain & Analytics Systems
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-sauravsz.netlify.app-8ec2c2?style=flat-square)](https://sauravsz.netlify.app)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-sauravsz-1e293b?style=flat-square&logo=github)](https://github.com/sauravsz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sauravsz-0077b5?style=flat-square&logo=linkedin)](https://linkedin.com/in/sauravsz)
+**Live Deployment:** [https://sauravsz.vercel.app](https://sauravsz.vercel.app)
 
-Personal portfolio and systems showcase for **Saurav** — MBA candidate in Operations & Analytics with a background in Mathematics (B.Sc., 9.05 CGPA), building practical supply chain tools and applied AI workflows.
+Personal portfolio and systems showcase for **Saurav Sinha** (`sauravsz`), MBA candidate in Operations & Marketing at Assam University, Silchar, with a B.Sc. in Mathematics.
 
-**Live Deployment:** [https://sauravsz.netlify.app](https://sauravsz.netlify.app)
+## Featured Systems & Case Studies
 
----
+| Work | Domain | Stack | Access |
+|---|---|---|---|
+| **torsz** | In-browser SQL IDE & 11 Operations Research solvers | React, TypeScript, Vite, `sql.js` WASM, Monaco | [Live App](https://torsz.vercel.app) · [GitHub](https://github.com/sauravsz/torsz) |
+| **Amul Market Study & Dashboard** | 1,974 pitches, 601 audited outlet visits (612 dashboard logs), 140 retailer surveys | Next.js, React, Tailwind CSS v4, Recharts, Python ETL | [Live Dashboard](https://szsalesdashboard.vercel.app) · [GitHub](https://github.com/sauravsz/amul-sales-dashboard) |
+| **RouteIQ** | Multi-scenario LP/MIP transportation optimizer & ESG risk simulator | Python, PuLP, NetworkX, Streamlit, ReportLab | [Live App](https://szrouteiq.streamlit.app) · [GitHub](https://github.com/sauravsz/RouteIQ) |
+| **Multi-Channel Replenishment Engine (`trackmed`)** | Asymmetric supplier lead-time horizons & time-anchored depletion math | Next.js, TypeScript, Supabase Postgres, SQLite | [Sanitized Repo](https://github.com/sauravsz/trackmed) |
+| **Assam Mental Health Ops DSS** | Two-Phase Simplex p-median siting (`-31.0%` travel time), Poisson & Markov modeling | React, TypeScript, Vite, Vitest (`15/15`) | *Private NESFIC 2026 Case Study* |
+| **E-Commerce Review Analyzer** | 200k-review NLP pipeline (XGBoost `0.815` F1), 6-aspect sentiment & anomaly detection | Python, XGBoost, TF-IDF, Plotly, Streamlit | *Private Analytics Case Study* |
+| **szcast** | Native macOS keyboard launcher & offline voice productivity suite (`143/143` tests) | Swift 6, SwiftUI, AppKit, CoreML | [Website](https://szcast.vercel.app) · [GitHub](https://github.com/sauravsz/szcast) |
 
-## 🎯 Focus & Profile
+## Tech Stack & Deployment
 
-I work at the intersection of **physical distribution operations**, **mathematical modeling**, and **modern AI engineering**:
+- **Build:** Vite 6 + TypeScript + Tailwind CSS v4 (`@tailwindcss/vite`)
+- **Typography:** `Geist` + `JetBrains Mono`
+- **Hosting:** Vercel (`vercel.json`)
 
-- **Quantitative Grounding:** Linear programming, transportation network balancing, Hungarian assignment modeling, Critical Path Method (CPM), and continuous inventory depletion curves.
-- **Field-Tested Constraints:** 2-month field research with **Amul (GCMMF)** surveying 140+ retail distribution beats in Silchar, analyzing trade margins, cold-chain logistics, and order turnaround friction.
-- **Applied Tool Building:** Developing fast, local-first and edge software using **Groq LPU**, **Ollama**, and **Edge APIs** to eliminate operational friction.
-- **Core Principle:** Math for quantitative optimization; fast AI inference for unstructured text, audio, and voice workflows.
+## Local Development
 
----
+```bash
+npm install
+npm run dev
+npm run build
+```
 
-## 🛠️ Featured Systems & Tools
+## Contact
 
-| Project | Description | Stack / Links |
-| :--- | :--- | :--- |
-| **torsz** | Interactive Operations Research suite implementing transportation network optimization with automated dummy-node balancing, Hungarian assignment modeling, and Critical Path Method (CPM) project Gantt charts. | [GitHub Repository](https://github.com/sauravsz/torsz) |
-| **SZRoute** | High-throughput edge AI gateway routing across 160+ AI providers with 15%–95% RTK token compression. | [Live Gateway](https://szroute.vercel.app) • [GitHub Repository](https://github.com/sauravsz/SZRoute) |
-| **JobOps** | Autonomous career scoring engine with automated single-page pdfLaTeX / LibreOffice resume generation. | [GitHub Repository](https://github.com/sauravsz/JobOps) |
-| **TrackMed** | Multi-channel medicine inventory replenishment engine with asymmetric supplier lead-time forecasting (Local 0–1d vs. Regional 3–5d vs. Online 7–10d) and natural language voice/text intent parsing via Groq API. | *Private Deployment* |
-
----
-
-## 📊 Field Research: Amul FMCG Distribution
-
-- **Scope:** 2 months of direct retail market observation across 140+ retail stores in Silchar.
-- **Key Findings:**
-  - **Asymmetric Margins:** Traditional mom-and-pop stores operate on thin 8–10% gross margins on staple dairy, requiring high turnover (>3x weekly).
-  - **Lead-Time Friction:** Local walk-in replenishments take 0–1 days but carry retail premiums, while distributor delivery takes 2–4 days, causing stockouts during demand spikes.
-  - **Tool Motivation:** Built automated depletion models to calculate exact "Order-By" cutoff dates before stockouts occur.
-
----
-
-## 🎓 Education
-
-- **MBA in Operations & Marketing** — *Assam (Central) University, Silchar* (2025 – 2027)
-  - Coursework: Supply Chain Management, Operations Research (OM 604), Total Quality Management (TQM), Logistics & Physical Distribution.
-- **B.Sc. in Mathematics (9.05 CGPA)** — *Gurucharan College, Silchar* (2019 – 2022)
-  - Focus: Linear Algebra, Optimization Techniques, Differential Calculus, Probability Theory.
-
----
-
-## 📐 Architecture & Design
-
-- **Aesthetic:** Bear-Minimalist typography paired with Apple/SwiftUI Liquid Glass specular lens physics (`#8EC2C2` accent, `#FBFBFA` canvas, `#14171A` text).
-- **Performance:** 100% static HTML5 + Tailwind CSS v4, zero external JavaScript framework bloat, 120 FPS hardware-accelerated transforms.
-- **Hosting:** Static zero-configuration deployment via Netlify.
-
----
-
-## 🌐 Connect
-
-- **Website:** [https://sauravsz.netlify.app](https://sauravsz.netlify.app)
-- **LinkedIn:** [linkedin.com/in/sauravsz](https://linkedin.com/in/sauravsz)
+- **Email:** `sauravsinhasz14@gmail.com`
+- **LinkedIn:** [linkedin.com/in/sauravsinhasz](https://www.linkedin.com/in/sauravsinhasz)
 - **GitHub:** [github.com/sauravsz](https://github.com/sauravsz)
